@@ -1,0 +1,32 @@
+Dimension,Group,Total_Customers,Churned_Customers,Churn_Rate_Percent
+Dependents,No,4933,1543,31.279140482465028
+Dependents,Yes,2110,326,15.450236966824646
+Gender,Female,3314,879,26.52383826191913
+Gender,Male,3333,883,26.49264926492649
+Gender,Unknown,396,107,27.02020202020202
+Location,East - California,311,74,23.79421221864952
+Location,East - Florida,297,78,26.262626262626267
+Location,East - Illinois,242,53,21.90082644628099
+Location,East - New York,310,78,25.161290322580644
+Location,East - Ohio,285,56,19.649122807017545
+Location,East - Texas,302,77,25.496688741721858
+Location,North - California,298,73,24.496644295302016
+Location,North - Florida,315,111,35.23809523809524
+Location,North - Illinois,292,84,28.767123287671232
+Location,North - New York,294,78,26.53061224489796
+Location,North - Ohio,259,65,25.096525096525095
+Location,North - Texas,277,70,25.27075812274368
+Location,South - California,292,90,30.82191780821918
+Location,South - Florida,303,86,28.38283828382838
+Location,South - Illinois,316,79,25.0
+Location,South - New York,277,78,28.158844765342963
+Location,South - Ohio,323,86,26.625386996904027
+Location,South - Texas,298,87,29.194630872483224
+Location,West - California,297,83,27.946127946127948
+Location,West - Florida,275,70,25.454545454545453
+Location,West - Illinois,286,83,29.02097902097902
+Location,West - New York,315,75,23.809523809523807
+Location,West - Ohio,301,77,25.581395348837212
+Location,West - Texas,278,78,28.05755395683453
+SeniorCitizen,Non-Senior,5901,1393,23.606168446026096
+SeniorCitizen,Senior,1142,476,41.68126094570928

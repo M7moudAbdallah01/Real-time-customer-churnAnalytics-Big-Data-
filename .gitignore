@@ -221,3 +221,29 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Spark
+**/checkpoints/
+**/spark-warehouse/
+
+# Local customer data
+**/customers_parquet/
+**/data/
+
+# Kafka local data
+**/kafka-logs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Local configuration and secrets
+.env
+*.key
+*.pem
+
+# IDE
+.vscode/
+.idea/
